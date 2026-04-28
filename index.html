@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Курс | Главная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">HTML<span>Курс</span></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link active">Главная</a></li>
+                    <li class="nav__item"><a href="lessons.html" class="nav__link">Практикум</a></li>
+                    <li class="nav__item"><a href="editor.html" class="nav__link">Уроки</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Создавайте веб-сайты <span class="accent">с нуля</span></h1>
+                    <p class="hero__text">Интерактивный курс по HTML для учеников 10–11 классов. Научитесь основам вёрстки, создавайте свои страницы и применяйте знания на практике.</p>
+                    <div class="hero__buttons">
+                        <a href="editor.html" class="btn btn-primary">Начать обучение</a>
+                        <a href="lessons.html" class="btn btn-secondary">Попробовать редактор</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <svg width="280" height="280" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="280" height="280" rx="30" fill="#0a2b5e"/>
+                        <text x="50%" y="45%" text-anchor="middle" fill="#00b4d8" font-size="48" font-family="monospace" dy=".3em">&lt;/&gt;</text>
+                        <text x="50%" y="65%" text-anchor="middle" fill="white" font-size="20" font-family="Inter">HTML + CSS</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Что вас ждёт?</h2>
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">📹</div>
+                        <h3 class="feature-card__title">Видеоуроки</h3>
+                        <p class="feature-card__text">Наглядные видео с объяснением ключевых тем: теги, атрибуты, структура документа.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">✏️</div>
+                        <h3 class="feature-card__title">Живой редактор</h3>
+                        <p class="feature-card__text">Пишите код прямо в браузере и сразу смотрите результат — от идеи до страницы.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🎓</div>
+                        <h3 class="feature-card__title">Для старшеклассников</h3>
+                        <p class="feature-card__text">Курс адаптирован под уровень 10–11 классов: минимум воды, максимум практики.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-block">
+            <div class="container info-block__container">
+                <div class="info-block__text">
+                    <h2>HTML — это просто</h2>
+                    <p>HTML (HyperText Markup Language) — язык разметки, который лежит в основе каждой веб-страницы. За 8 академических часов вые основные теги, научитесь структурировать контент и подготовитесь к созданию собственных проектов.</p>
+                    <ul class="info-list">
+                        <li>Блочные и строчные элементы</li>
+                        <li>Гиперссылки и навигация</li>
+                        <li>Вставка изображений и видео</li>
+                        <li>Таблицы и списки</li>
+                        <li>Основы стилизации через CSS</li>
+                    </ul>
+                </div>
+                <div class="info-block__code">
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Моя страница&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>© 2026 HTML Курс | Обучение программированию для школьников</p>
+           
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html> 

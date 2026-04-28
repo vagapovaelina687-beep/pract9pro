@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Курс | Живой редактор кода</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">HTML<span>Курс</span></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="lessons.html" class="nav__link">Практикум</a></li>
+                    <li class="nav__item"><a href="editor.html" class="nav__link ">Уроки</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container editor-container">
+            <h1 class="page-title">Интерактивный редактор кода</h1>
+            <p class="page-subtitle">Пишите HTML, CSS и JavaScript — результат появится справа. Попробуйте изменить пример или создайте свою страницу!</p>
+
+            <div class="editor-layout">
+                <div class="editor-panel">
+                    <div class="editor-header">
+                        <span class="editor-label">Редактор кода</span>
+                        <div class="editor-buttons">
+                            <button id="runBtn" class="btn btn-primary btn-small">▶ Запустить</button>
+                            <button id="resetBtn" class="btn btn-secondary btn-small">⟳ Сбросить</button>
+                        </div>
+                    </div>
+                    <textarea id="codeEditor" class="code-textarea" spellcheck="false">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;style&gt;
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f8ff;
+            text-align: center;
+            padding: 2rem;
+        }
+        h1 {
+            color: #0047ab;
+        }
+        p {
+            color: #0a2b5e;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Привет, мир!&lt;/h1&gt;
+    &lt;p&gt;Это мой первый код в онлайн-редакторе.&lt;/p&gt;
+    &lt;button onclick="alert('Ура! Работает!')"&gt;Нажми меня&lt;/button&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+                    <div class="example-hint">
+                        <span>💡 Подсказка: можно менять стили, добавлять картинки и даже JavaScript!</span>
+                    </div>
+                </div>
+                <div class="preview-panel">
+                    <div class="editor-header">
+                        <span class="editor-label">Результат</span>
+                    </div>
+                    <iframe id="previewFrame" class="preview-iframe" title="Результат выполнения кода" sandbox="allow-same-origin allow-scripts allow-popups allow-forms allow-modals"></iframe>
+                </div>
+            </div>
+
+            <div class="editor-tips">
+                <h3> Примеры для экспериментов</h3>
+                <div class="tips-grid">
+                    <div class="tip-card" data-code="example1">
+                        <strong>Таблица</strong>
+                        <pre>&lt;table border="1"&gt;
+  &lt;tr&gt;&lt;th&gt;Имя&lt;/th&gt;&lt;th&gt;Возраст&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Анна&lt;/td&gt;&lt;td&gt;16&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</pre>
+                        <button class="btn-tiny load-example" data-example="example1">Загрузить</button>
+                    </div>
+                    <div class="tip-card" data-code="example2">
+                        <strong>Форма</strong>
+                        <pre>&lt;form&gt;
+  &lt;input type="text" placeholder="Ваше имя"&gt;
+  &lt;button&gt;Отправить&lt;/button&gt;
+&lt;/form&gt;</pre>
+                        <button class="btn-tiny load-example" data-example="example2">Загрузить</button>
+                    </div>
+                    <div class="tip-card" data-code="example3">
+                        <strong>Стилизованная карточка</strong>
+                        <pre>&lt;div style="border:2px solid #00b4d8; padding:1rem;"&gt;
+  &lt;h3&gt;Карточка товара&lt;/h3&gt;
+  &lt;p&gt;Цена: 999 ₽&lt;/p&gt;
+&lt;/div&gt;</pre>
+                        <button class="btn-tiny load-example" data-example="example3">Загрузить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>© 2026 HTML Курс | Обучение программированию для школьников</p>
+           
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

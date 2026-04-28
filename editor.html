@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Курс | Видеоуроки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">HTML<span>Курс</span></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="lessons.html" class="nav__link ">Практикум</a></li>
+                    <li class="nav__item"><a href="editor.html" class="nav__link">Уроки</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="page-title">Видеоуроки по HTML</h1>
+            <p class="page-subtitle">Смотрите и повторяйте — каждый урок сопровождается практическими примерами.</p>
+
+            <div class="lessons-grid">
+                <!-- Урок 1 -->
+                <div class="lesson-card">
+                    <h2 class="lesson-card__title">Урок 1. Структура HTML-документа</h2>
+                    <p class="lesson-card__desc">Узнайте, из каких частей состоит любой HTML-файл, что такое DOCTYPE, теги &lt;html&gt;, &lt;head&gt;, &lt;body&gt;.</p>
+                    <div class="video-wrapper">
+                       
+      <iframe
+        width="720"
+        height="405"
+        src="https://rutube.ru/play/embed/c3c36d2873c705805eb367e5248ed448"
+        style="border: none;"
+        allow="clipboard-write; autoplay"
+        allowFullScreen
+      ></iframe>
+    
+                </div>
+
+                
+</div>
+
+                <!-- Урок 2 -->
+                <div class="lesson-card">
+                    <h2 class="lesson-card__title">Урок 2. Текстовые теги и списки</h2>
+                    <p class="lesson-card__desc">Заголовки h1-h6, абзацы, жирный и курсивный текст. Создание маркированных и нумерованных списков.</p>
+                    <div class="video-wrapper">
+                       <iframe
+        width="720"
+        height="405"
+        src="https://rutube.ru/play/embed/0461461486064c714bfdff08d2a5c30e"
+        style="border: none;"
+        allow="clipboard-write; autoplay"
+        allowFullScreen
+      ></iframe>
+                    </div>
+                </div>
+
+                <!-- Урок 3 -->
+                <div class="lesson-card">
+                    <h2 class="lesson-card__title">Урок 3. Изображения и ссылки</h2>
+                    <p class="lesson-card__desc">Как вставлять картинки с помощью тега &lt;img&gt;, создавать гиперссылки &lt;a&gt; и управлять атрибутами href, target, alt.</p>
+                    <div class="video-wrapper">
+                       <iframe
+        width="720"
+        height="405"
+        src="https://rutube.ru/play/embed/0461461486064c714bfdff08d2a5c30e"
+        style="border: none;"
+        allow="clipboard-write; autoplay"
+        allowFullScreen
+      ></iframe>
+    
+                </div>
+                </div>
+                </div>
+
+
+
+               <!-- Отдельный блок шпаргалки внизу страницы -->
+<section class="cheatsheet-section">
+    <div class="container">
+        <h2 class="section-title">Шпаргалка по основным тегам HTML</h2>
+        <p class="cheatsheet-subtitle">Быстрый доступ к часто используемым тегам и их описанию. Используйте во время выполнения заданий!</p>
+
+        <div class="table-wrapper">
+            <table class="tag-table">
+                <thead>
+                    <tr>
+                <th>Тег</th>
+                <th>Описание</th>
+                <th>Пример использования</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>&lt;h1&gt;...&lt;/h1&gt;</code></td>
+                <td>Главный заголовок страницы</td>
+                <td><code>&lt;h1&gt;Мой сайт&lt;/h1&gt;</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;p&gt;...&lt;/p&gt;</code></td>
+                <td>Абзац текста</td>
+                <td><code>&lt;p&gt;Это абзац текста.&lt;/p&gt;</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;a href="..."&gt;...&lt;/a&gt;</code></td>
+                <td>Гиперссылка</td>
+                <td><code>&lt;a href="page.html"&gt;Ссылка&lt;/a&gt;</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;img src="..." alt="..."&gt;</code></td>
+                <td>Изображение</td>
+                <td><code>&lt;img src="photo.jpg" alt="Фото"&gt;</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;ul&gt; / &lt;ol&gt;</code></td>
+                <td>Маркированный / нумерованный список</td>
+                <td><code>&lt;ul&gt;&lt;li&gt;Пункт&lt;/li&gt;&lt;/ul&gt;</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;div&gt;...&lt;/div&gt;</code></td>
+                <td>Универсальный блочный контейнер</td>
+                <td><code>&lt;div class="content"&gt;...</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;span&gt;...&lt;/span&gt;</code></td>
+                <td>Универсальный строчный контейнер</td>
+                <td><code>&lt;span style="color:red"&gt;текст&lt;/span&gt;</code></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+
+</section>
+            
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>© 2026 HTML Курс | Обучение программированию для школьников</p>
+            
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
